@@ -76,7 +76,7 @@
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-webflux</artifactId>
-            <version>${spring-web-version}</version>
+            <version>5.3.39</version>
         </dependency>
 
         <dependency>
